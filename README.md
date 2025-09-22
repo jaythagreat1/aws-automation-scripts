@@ -3,7 +3,7 @@
 Practical, minimal AWS automation scripts for daily Cloud Engineer / Solutions Architect tasks.
 All scripts use Python + boto3.
 
-![CI](https://github.com/<YOUR_USERNAME>/aws-automation-scripts/actions/workflows/ci.yml/badge.svg)
+![CI](https://github.com/jaythagreat1/aws-automation-scripts/actions/workflows/ci.yml/badge.svg)
 
 ## Contents
 - EC2: list / start / stop instances
